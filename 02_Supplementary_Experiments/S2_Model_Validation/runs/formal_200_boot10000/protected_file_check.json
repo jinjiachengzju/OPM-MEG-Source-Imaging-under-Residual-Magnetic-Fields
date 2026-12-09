@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "protected_files_before": 184,
+  "protected_files_after": 184,
+  "modified_or_missing_files": [],
+  "new_files_in_protected_scope": [],
+  "manifest_input_hash_mismatches": [],
+  "hash_detail_csv": "protected_file_sha256.csv"
+}

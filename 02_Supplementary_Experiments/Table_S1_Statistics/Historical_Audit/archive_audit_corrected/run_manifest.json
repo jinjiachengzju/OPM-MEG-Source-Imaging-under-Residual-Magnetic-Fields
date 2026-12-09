@@ -1,0 +1,56 @@
+{
+  "status": "complete",
+  "mode": "audit",
+  "started_utc": "2026-12-05T15:11:28.919614+00:00",
+  "localization_statistic": "RMS",
+  "effect_statistic": "paired difference of RMS",
+  "settings": {
+    "trials": 200,
+    "grid_trials": 50,
+    "lambdas": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "grid_2mm": true,
+    "grid_2mm_skip_reason": "",
+    "noise_source": "auto",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20260602,
+    "independent_seed": 20260603,
+    "chunk_points": 4096,
+    "blas_threads": 2,
+    "historical_bootstrap_replicates": 10000
+  },
+  "s2_run": "dataset/s2_model_validation/runs/formal_200_boot10000",
+  "software": {
+    "python": "3.12.14",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "solver": {
+    "covariance": "inverse of trace/M loaded second moment",
+    "source_grams": "pseudoinverse after trace loading, without division by three",
+    "pseudoinverse_cutoff": "NumPy default rcond 1e-15 (no explicit rcond override)",
+    "noise_normalization": "trace of loaded L.T@L pseudoinverse"
+  },
+  "code_hashes": {
+    "dataset/s4_numerical_reliability/archive.py": "b0f48f57f87d315321d07c412b1435750869803ff8d596b265ac9deb87d8488f",
+    "dataset/s4_numerical_reliability/common.py": "09204b3a6f140ddf73eac4aed3180304a06634377c9c7f57494594a87b4f5c51",
+    "dataset/s4_numerical_reliability/draw.py": "696922967eed45b67a5b577e54cff3f4d1438652ca99c45fbbeb2038366d4e3a",
+    "dataset/s4_numerical_reliability/run_s4.py": "1d33566ecc561dfd7fd4485762198b58b104700b17b1ca3f4a8baac2bc763453",
+    "dataset/s4_numerical_reliability/sensitivity.py": "ecbeff4aaaf0ec8f11085223fce80bc06f2b6a7d0c3ad7536687b3024afb9457",
+    "dataset/s4_numerical_reliability/config.json": "d626baa5383be4a35f6542b6cd2bc2c10554fce76852fb13236e6a907cd68053",
+    "dataset/s4_numerical_reliability/requirements.txt": "25412683eb8f0b0049e66b26009838e23bc6cb4d4979f9da0f289599b0dab630"
+  },
+  "elapsed_seconds": 3.958107099999779
+}

@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "trial_rows": 7152,
+  "status_counts": {
+    "ok": 7152
+  },
+  "trial_cells": 13,
+  "bootstrap_tables_recomputed": {
+    "model_summary": 39,
+    "paired_effects": 26,
+    "calibration_summary": 16,
+    "generator_contrasts": 6
+  },
+  "coordinates_and_distances_checked": 7152,
+  "raw_noise_records": 728,
+  "pilot_overlap_rows_checked": 780,
+  "n_additional_absolute_change_rows": {
+    "generator": 9,
+    "calibration": 24
+  },
+  "checks_passed": [
+    "formal_settings",
+    "full_geometry",
+    "generator_diagnostics",
+    "linewidth_audits",
+    "LCMV_contraction",
+    "orientation_draws",
+    "clean_inputs",
+    "trial_coverage_and_pairing",
+    "location_error_arithmetic",
+    "failure_counters",
+    "bootstrap_table_recomputation"
+  ]
+}

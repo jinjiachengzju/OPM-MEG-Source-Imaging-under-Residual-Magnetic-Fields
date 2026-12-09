@@ -1,0 +1,166 @@
+{
+  "status": "complete",
+  "mode": "full",
+  "base_run": "dataset/s4_numerical_reliability/runs/formal_rms",
+  "s2_run": "dataset/s2_model_validation/runs/formal_200_boot10000",
+  "settings": {
+    "trials": 200,
+    "grid_trials": 50,
+    "lambdas": [
+      0.01,
+      0.025,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "thresholds": [
+      0.3,
+      0.5,
+      0.7
+    ],
+    "grid_2mm": true,
+    "grid_2mm_skip_reason": "",
+    "noise_source": "auto",
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 20260602,
+    "independent_seed": 20260603,
+    "chunk_points": 4096,
+    "blas_threads": 4,
+    "historical_bootstrap_replicates": 10000
+  },
+  "software": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "code_hashes": {
+    "dataset/s4_numerical_reliability/archive.py": "9e66db3032cb7835febe0d3e7f6d500cbd4d436b27279dc2214eb3d25f400b23",
+    "dataset/s4_numerical_reliability/common.py": "09204b3a6f140ddf73eac4aed3180304a06634377c9c7f57494594a87b4f5c51",
+    "dataset/s4_numerical_reliability/complete_s3_grid.py": "355a28f7ecfaff9b09e11b61f734c697ed738dada95bd4d07d9f63d859883d10",
+    "dataset/s4_numerical_reliability/draw.py": "977cd164a9b17f70ebb70f7ddd99b82172d3e578b1e20ce1b841983609e2bc6e",
+    "dataset/s4_numerical_reliability/run_s4.py": "1d33566ecc561dfd7fd4485762198b58b104700b17b1ca3f4a8baac2bc763453",
+    "dataset/s4_numerical_reliability/sensitivity.py": "ddb122a8e53307555d76395db720f27ee8a78c33fc0766f588f17770d6e7aa41"
+  },
+  "n_localization_rows": 10500,
+  "n_added_rows": 150,
+  "n_failed": 0,
+  "extension": {
+    "noise_source": "archived_noise",
+    "noise_seed": 20260601,
+    "linewidth_audit": {
+      "status": "pass",
+      "reference_nT": {
+        "min": 7.83713887502199,
+        "mean": 7.837593259488784,
+        "max": 7.838470587188577
+      },
+      "computed_nT": {
+        "min": 7.83713887502199,
+        "mean": 7.837593259488784,
+        "max": 7.838470587188577
+      },
+      "rtol": 1e-06
+    },
+    "legacy_cross_axis_channels_checked": 128,
+    "fixed_point_residual_max": 5.233333262251244e-09,
+    "fine_block_power_parity": [
+      {
+        "case": "bres_4_nT",
+        "grid_mm": 2,
+        "model": "ideal",
+        "boundary_points_checked": 30,
+        "relative_power_difference": 3.8374012065209194e-14
+      },
+      {
+        "case": "bres_4_nT",
+        "grid_mm": 2,
+        "model": "gain",
+        "boundary_points_checked": 30,
+        "relative_power_difference": 4.1994892604834136e-14
+      },
+      {
+        "case": "bres_4_nT",
+        "grid_mm": 2,
+        "model": "full",
+        "boundary_points_checked": 30,
+        "relative_power_difference": 1.578324960597742e-14
+      }
+    ],
+    "case": "bres_4_nT",
+    "grid_mm": 2,
+    "n_grid": 57642,
+    "trial_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49
+    ],
+    "noise_sha256": "6f03ed0b1eed66d4f1e8bac71ba6f70ec9fe3cf72fcacc272b0a6a18ed7847ee",
+    "threshold_ties": 0,
+    "paired_rms_2mm_minus_4mm": {
+      "ideal": {
+        "rms_mm": -1.3156987774992004,
+        "ci_lower_mm": -1.6169518880055629,
+        "ci_upper_mm": -1.0428146858002414
+      },
+      "gain": {
+        "rms_mm": -0.4669384432244428,
+        "ci_lower_mm": -0.5461605761329482,
+        "ci_upper_mm": -0.4127071521096763
+      },
+      "full": {
+        "rms_mm": -0.22311211080929993,
+        "ci_lower_mm": -0.35654955471342403,
+        "ci_upper_mm": -0.10636827744560931
+      }
+    },
+    "elapsed_seconds": 116.25307469999984
+  }
+}

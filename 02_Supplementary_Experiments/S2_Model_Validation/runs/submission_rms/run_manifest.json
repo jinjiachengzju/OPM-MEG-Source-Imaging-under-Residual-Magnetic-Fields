@@ -1,0 +1,43 @@
+{
+  "status": "complete",
+  "mode": "full",
+  "analysis": "paired_RMS_postprocessing",
+  "settings": {
+    "seed": 20260601,
+    "main_trials": 200,
+    "orientation_draws": 8,
+    "orientation_noise_trials": 16,
+    "bootstrap_replicates": 10000,
+    "field_bias_nT": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "orientation_rms_deg": [
+      0.0,
+      0.5,
+      2.0
+    ],
+    "rk4_substeps": 8,
+    "warmup_s": 0.2,
+    "blas_threads": 2
+  },
+  "input_hashes": [
+    {
+      "path": "dataset/s2_model_validation/runs/formal_200_boot10000/trial_results.csv",
+      "sha256": "39e0ef796dc6e43b31310da55b0559a137b7fcbffac8eef740bc21a87980f45b"
+    },
+    {
+      "path": "dataset/s2_model_validation/runs/formal_200_boot10000/run_manifest.json",
+      "sha256": "21d104e2e1ae84a583856dd5c3d8d41695d8aaec52c94d2ea81a2e541a4e7073"
+    },
+    {
+      "path": "dataset/s2_model_validation/summaries.py",
+      "sha256": "1989295fb264f67d0ece9f896ad9e3e410686a816ab9bf653a0db64bfd92c51a"
+    }
+  ],
+  "n_trial_rows": 7152,
+  "n_failed_localizations": 0
+}

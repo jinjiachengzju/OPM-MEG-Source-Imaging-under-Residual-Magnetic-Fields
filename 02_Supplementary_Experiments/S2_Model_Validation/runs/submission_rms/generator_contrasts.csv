@@ -1,0 +1,10 @@
+case,comparison,statistic,status,n_trials,n_valid,n_failed,n_draws,n_valid_draws,estimate_mm,ci_lower_mm,ci_upper_mm
+bres_0_nT,ideal_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,-0.026411060326297253,-0.08361335538867623,0.030463053816690552
+bres_0_nT,gain_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,-0.0032325882293089414,-0.056311917581156945,0.050201586225953936
+bres_0_nT,ideal_minus_gain,change_in_RMS_difference,ok,200,200,0,1,1,-0.023178472096988312,-0.05870849129281035,0.009974075333126104
+bres_4_nT,ideal_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,-3.2342776150066745,-3.771431162850348,-2.6792593002793743
+bres_4_nT,gain_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,0.15767803212560683,-0.1786395988473854,0.551009259747333
+bres_4_nT,ideal_minus_gain,change_in_RMS_difference,ok,200,200,0,1,1,-3.391955647132285,-3.8082786347719617,-3.0040787194315417
+comsol_theta5deg,ideal_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,-0.12634333868546666,-0.22711373338374619,-0.02598635318126354
+comsol_theta5deg,gain_minus_full,change_in_RMS_difference,ok,200,200,0,1,1,-0.13122788153663922,-0.2727172400797114,-0.0037335292472195007
+comsol_theta5deg,ideal_minus_gain,change_in_RMS_difference,ok,200,200,0,1,1,0.004884542851172569,-0.10953271721299862,0.12397805195719871

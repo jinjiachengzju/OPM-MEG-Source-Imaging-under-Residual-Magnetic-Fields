@@ -1,0 +1,12 @@
+{
+  "seed": 20260601,
+  "main_trials": 200,
+  "orientation_draws": 8,
+  "orientation_noise_trials": 16,
+  "bootstrap_replicates": 10000,
+  "field_bias_nT": [-1.0, -0.5, 0.0, 0.5, 1.0],
+  "orientation_rms_deg": [0.0, 0.5, 2.0],
+  "rk4_substeps": 8,
+  "warmup_s": 0.2,
+  "blas_threads": 2
+}

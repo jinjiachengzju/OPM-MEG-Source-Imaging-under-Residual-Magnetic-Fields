@@ -1,0 +1,167 @@
+{
+  "status": "complete",
+  "mode": "pilot",
+  "start_utc": "2026-12-05T03:12:17.299863+00:00",
+  "settings": {
+    "seed": 20260601,
+    "main_trials": 20,
+    "orientation_draws": 4,
+    "orientation_noise_trials": 5,
+    "bootstrap_replicates": 10000,
+    "field_bias_nT": [
+      -1.0,
+      -0.5,
+      0.0,
+      0.5,
+      1.0
+    ],
+    "orientation_rms_deg": [
+      0.0,
+      0.5,
+      2.0
+    ],
+    "rk4_substeps": 8,
+    "warmup_s": 0.2,
+    "blas_threads": 2
+  },
+  "input_hashes": [
+    {
+      "path": "dataset/s2_model_validation/config.json",
+      "sha256": "0a8bdc76aaf84caf30e7c7793b68db0886b7423aa6247e7c282bc935eab61503"
+    },
+    {
+      "path": "dataset/s2_model_validation/requirements.txt",
+      "sha256": "25412683eb8f0b0049e66b26009838e23bc6cb4d4979f9da0f289599b0dab630"
+    },
+    {
+      "path": "dataset/s2_model_validation/baseline.py",
+      "sha256": "9d31358ac5cffa7b9f0f1b4614b9892ec0cbbbe9292c8c06dddc41f0e3d0277c"
+    },
+    {
+      "path": "dataset/s2_model_validation/experiment.py",
+      "sha256": "8427a2e81deceb2d4bf919639b6542611e573995726df7913a14cbd6efb5363e"
+    },
+    {
+      "path": "dataset/s2_model_validation/model.py",
+      "sha256": "662ba665259ffdeef0cedc755e4b445ac15ee35b4ea610a6a1e7baf567eac37d"
+    },
+    {
+      "path": "dataset/s2_model_validation/plot_s2.py",
+      "sha256": "1f1282554641302c24a7b97fbba16dc1f5352dd5d00c21b03d55183bfed7f9c4"
+    },
+    {
+      "path": "dataset/s2_model_validation/run_s2.py",
+      "sha256": "da1d3e11fa2e7a777554a2fd0ad970ba7d7fb90691748bd0fa65efb020de7a79"
+    },
+    {
+      "path": "dataset/s2_model_validation/summaries.py",
+      "sha256": "03afacf42127b2a327dedf4732e272ccd963d6d3f75bbcf0d57deb14e327594c"
+    },
+    {
+      "path": "dataset/scripts/fig3d.py",
+      "sha256": "ba8ff84e2debe5bd3f69880b2aed09c94402b0d743c893fba49448882cea3018"
+    },
+    {
+      "path": "dataset/scripts/fig5def.py",
+      "sha256": "0e391417e0ded1290b366bc6b5d3e605c227904d16bf207aec8cbcd3bc7b2c99"
+    },
+    {
+      "path": "dataset/scripts/sensor_B_local_M128_theta5deg.csv",
+      "sha256": "d527bc598dd6981c09f3969c395145b2d1e031019c629164e2720f2d7fad3137"
+    },
+    {
+      "path": "dataset/data/fig3/fig3d/04_simulation_results_Bres0to20_step1_Gzz10_fixed_LCMV_centroid_M128_K500_LinearTrueGT_AlgebraicSteadyState_DynamicHWHM_LongFilter12s_Center6s_Noise15fTperSqrtHz.csv",
+      "sha256": "7dbe718fed51d747c6a5439593dffb0c24a4a0537d86460d5c3613eee122fd17"
+    },
+    {
+      "path": "dataset/data/fig5/06_COMSOL_theta5deg_LCMV_centroid_M128_K500_LinearTrueGT_AlgebraicSteadyState_DynamicHWHM_LongFilter12s_Center6s_Noise15fTperSqrtHz_MeanLocalizationError_summary.csv",
+      "sha256": "e565685015a981ad4032c8db6992401e710167abd9c0c858782f6e2dce53a7ef"
+    },
+    {
+      "path": "dataset/s1_bloch_validation/inputs.py",
+      "sha256": "b0f691c6a308ae195838028e5230fa9c3fda32db4cf6aa0bc1676783e6efe2ac"
+    },
+    {
+      "path": "dataset/s1_bloch_validation/response.py",
+      "sha256": "489ae496646897d22b6d77227a2268450d7560bacda211dbfbc97391cad6c985"
+    },
+    {
+      "path": "dataset/src/forward_model/bloch_ground_truth.py",
+      "sha256": "bcc477201cc68a3efa47ee1a426bce7d711498b89079a5eb2adadc768e0548a7"
+    },
+    {
+      "path": "dataset/src/forward_model/physics_matrix.py",
+      "sha256": "6e40c0c5f2e7623820b0812bebb405e88b566a9ea93f03c3291281e5c1c71893"
+    },
+    {
+      "path": "dataset/src/inverse_solver/solvers.py",
+      "sha256": "df2d62d62ea08a6796491dce9c0c85daec703b0e8d726754a17c63b9ca624fa2"
+    },
+    {
+      "path": "dataset/src/forward_model/mismatch_builder.py",
+      "sha256": "ed638aa9f43b0a46e5f4b1c4a6a2aaba7312fd3296cbaa8b79b191d14dee75dd"
+    }
+  ],
+  "paper_parameters": {
+    "R_HEAD": 0.1,
+    "R_SENSORS": 0.11,
+    "GRID_SPACING": 0.008,
+    "DIPOLE_MOMENT": 1e-08,
+    "DELTA_B_HWHM": 2e-09,
+    "BLOCH_Q_CONST": 1.0,
+    "BLOCH_GAMMA_RAD_PER_T": 175929188601.0284,
+    "BLOCH_TSE": 1.261e-05,
+    "BLOCH_T2_ALLBUT_RSE": 0.00072535,
+    "BLOCH_NUCLEAR_SPIN": 1.5,
+    "BLOCH_P0_TARGET": 0.8,
+    "BLOCH_RPUMP_RATE": 1102.9158337354381,
+    "ALGEBRAIC_SOLVER_MAX_ITER": 100,
+    "ALGEBRAIC_SOLVER_ATOL": 1e-10,
+    "ALGEBRAIC_SOLVER_RTOL": 1e-08,
+    "ALGEBRAIC_SOLVER_DAMPING": 0.5,
+    "ALGEBRAIC_RESIDUAL_THRESHOLD": 1e-08,
+    "M_CHANNELS_LIST": [
+      128
+    ]
+  },
+  "paper_parameter_lines_fig3d": {
+    "R_HEAD": 47,
+    "R_SENSORS": 48,
+    "GRID_SPACING": 49,
+    "DIPOLE_MOMENT": 50,
+    "DELTA_B_HWHM": 53,
+    "BLOCH_Q_CONST": 97,
+    "BLOCH_GAMMA_RAD_PER_T": 98,
+    "BLOCH_TSE": 99,
+    "BLOCH_T2_ALLBUT_RSE": 100,
+    "BLOCH_NUCLEAR_SPIN": 101,
+    "BLOCH_P0_TARGET": 102,
+    "BLOCH_RPUMP_RATE": 103,
+    "ALGEBRAIC_SOLVER_MAX_ITER": 109,
+    "ALGEBRAIC_SOLVER_ATOL": 110,
+    "ALGEBRAIC_SOLVER_RTOL": 111,
+    "ALGEBRAIC_SOLVER_DAMPING": 112,
+    "ALGEBRAIC_RESIDUAL_THRESHOLD": 114,
+    "M_CHANNELS_LIST": 135
+  },
+  "sampling_Hz": 500,
+  "analysis_band_Hz": [
+    1,
+    40
+  ],
+  "Butterworth_design_order": 4,
+  "lcmv_reg": 0.05,
+  "noise_asd_fT_per_sqrt_Hz": 15,
+  "rk4_step_s": 0.00025,
+  "warmup_effective_s": 0.2,
+  "software": {
+    "python": "3.12.14",
+    "system": "Windows-11-10.0.26300-SP0",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "elapsed_seconds": 101.08531260000018,
+  "n_trial_rows": 780,
+  "n_failed_localizations": 0
+}

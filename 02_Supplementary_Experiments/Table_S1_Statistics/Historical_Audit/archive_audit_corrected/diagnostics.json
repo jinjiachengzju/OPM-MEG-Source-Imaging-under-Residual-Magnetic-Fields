@@ -1,0 +1,71 @@
+{
+  "archive": {
+    "figure3d_rms_sd_checks": 12,
+    "figure4_marker_checks": 12,
+    "fig5_archive_max_abs_disagreement_mm": 1.7504220295450068e-11,
+    "archive_source_lines": {
+      "fig3d.py": {
+        "for trial_index in range(batch_size)": [
+          870
+        ],
+        "solver.fit_cov(B_analysis_t)": [
+          879
+        ],
+        "for name, L_algo": [
+          796,
+          880
+        ],
+        "condition_seed = (": [
+          1062
+        ],
+        "MC_BATCH_SIZE = 2": [
+          74
+        ]
+      },
+      "fig4.py": {
+        "solver.fit_cov(analysis_batch[trial_in_batch])": [
+          1257
+        ],
+        "for model_name in MODEL_KEYS": [
+          1258,
+          1312,
+          2205,
+          2243
+        ],
+        "trialwise_localization_errors_cm=trialwise_errors_cm": [
+          1985
+        ],
+        "MC_BATCH_SIZE = 2": [
+          89
+        ],
+        "slice_power / slice_peak": [
+          1298
+        ],
+        "mean_power_display = mean_power_raw / display_peak": [
+          1338
+        ]
+      },
+      "fig5def.py": {
+        "solver.fit_cov(B_analysis_6s_t)": [
+          1970
+        ],
+        "for name, L_algo in model_leadfields": [
+          1981
+        ],
+        "errors[name][\"centroid\"].append(le_centroid_mm)": [
+          2004
+        ],
+        "\"trial_index\": np.arange(1, K_TRIALS + 1)": [
+          2806
+        ]
+      }
+    }
+  },
+  "protection": {
+    "n_files_checked": 204,
+    "sha256_matches": true,
+    "changed": [],
+    "added": [],
+    "removed": []
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "zero_field": {
+    "status": "pass",
+    "signed_reference_P_per_T": -102088189.56140478,
+    "reference_linewidth_nT": 7.836361908630087
+  },
+  "cases": [
+    {
+      "case": "bres_0_nT",
+      "operating_points_ok": 128,
+      "operating_points_tested": 128,
+      "frozen_dc_check": {
+        "analytic_max_scaled_error": 4.3789441626566017e-16,
+        "finite_difference_max_scaled_error": 9.811781858314209e-09,
+        "max_original_weight_error": 6.661338147750939e-16,
+        "original_alpha_channels_tested": 128,
+        "original_alpha_channels_masked": 0,
+        "status": "pass"
+      },
+      "representative_sensor_id": 64,
+      "dynamic_jacobian": {
+        "fd_relative_A_change": 7.0386654587103356e-12,
+        "fd_relative_D_change": 2.622093797752208e-11,
+        "fd_scaled_dc_change": 1.3562500286680406e-12,
+        "fd_step_polarization_used": 5e-06,
+        "fd_step_T_used": 5e-13,
+        "status": "pass",
+        "spectral_abscissa_per_s": -310.5267688965319,
+        "fd_tolerance": 1e-05
+      },
+      "stored_linewidth_audit": {
+        "status": "pass",
+        "reference_nT": {
+          "min": 7.836376348904411,
+          "mean": 7.836390793805758,
+          "max": 7.836421863064255
+        },
+        "computed_nT": {
+          "min": 7.836376348904411,
+          "mean": 7.8363907938057595,
+          "max": 7.836421863064255
+        },
+        "rtol": 1e-06
+      }
+    },
+    {
+      "case": "bres_4_nT",
+      "operating_points_ok": 128,
+      "operating_points_tested": 128,
+      "frozen_dc_check": {
+        "analytic_max_scaled_error": 4.3798144786238234e-16,
+        "finite_difference_max_scaled_error": 6.103250793471402e-09,
+        "max_original_weight_error": 4.440892098500626e-16,
+        "original_alpha_channels_tested": 128,
+        "original_alpha_channels_masked": 0,
+        "status": "pass"
+      },
+      "representative_sensor_id": 64,
+      "dynamic_jacobian": {
+        "fd_relative_A_change": 7.394788752208735e-11,
+        "fd_relative_D_change": 1.3448921236988797e-11,
+        "fd_scaled_dc_change": 1.6023213646298366e-11,
+        "fd_step_polarization_used": 5e-06,
+        "fd_step_T_used": 5e-13,
+        "status": "pass",
+        "spectral_abscissa_per_s": -305.0569829597622,
+        "fd_tolerance": 1e-05
+      },
+      "time_domain": [
+        {
+          "status": "pass",
+          "frequency_Hz": 1.0,
+          "axis": "y",
+          "drive_peak_T": 7.837471328518461e-13,
+          "method": "DOP853",
+          "rtol": 1e-09,
+          "atol": 1e-12,
+          "max_step_s": 0.03125,
+          "discarded_cycles": 2,
+          "fitted_cycles": 3,
+          "fit_start_s": 2.0,
+          "fit_stop_s": 5.0,
+          "fit_samples": 192,
+          "nfev": 7706,
+          "fit_real_P_per_T": -69883577.6677891,
+          "fit_imag_P_per_T": 644100.7485624716,
+          "reference_real_P_per_T": -69883585.15019278,
+          "reference_imag_P_per_T": 644098.2714816525,
+          "phase_difference_deg": -2.08725993770084e-06,
+          "relative_complex_error": 1.1277948852967222e-07,
+          "relative_complex_error_tolerance": 0.005
+        },
+        {
+          "status": "pass",
+          "frequency_Hz": 10.0,
+          "axis": "y",
+          "drive_peak_T": 7.837471328518461e-13,
+          "method": "DOP853",
+          "rtol": 1e-09,
+          "atol": 1e-12,
+          "max_step_s": 0.003125,
+          "discarded_cycles": 2,
+          "fitted_cycles": 3,
+          "fit_start_s": 0.2,
+          "fit_stop_s": 0.5,
+          "fit_samples": 192,
+          "nfev": 2222,
+          "fit_real_P_per_T": -70038690.11449718,
+          "fit_imag_P_per_T": 6698532.783022028,
+          "reference_real_P_per_T": -70038688.58098334,
+          "reference_imag_P_per_T": 6698532.403512265,
+          "phase_difference_deg": -1.8875341101524623e-07,
+          "relative_complex_error": 2.245330533766514e-08,
+          "relative_complex_error_tolerance": 0.005
+        },
+        {
+          "status": "pass",
+          "frequency_Hz": 40.0,
+          "axis": "y",
+          "drive_peak_T": 7.837471328518461e-13,
+          "method": "DOP853",
+          "rtol": 1e-09,
+          "atol": 1e-12,
+          "max_step_s": 0.00078125,
+          "discarded_cycles": 2,
+          "fitted_cycles": 3,
+          "fit_start_s": 0.05,
+          "fit_stop_s": 0.125,
+          "fit_samples": 192,
+          "nfev": 2222,
+          "fit_real_P_per_T": -61796049.48485402,
+          "fit_imag_P_per_T": 32026493.466655344,
+          "reference_real_P_per_T": -61796048.77919003,
+          "reference_imag_P_per_T": 32026493.04641641,
+          "phase_difference_deg": -3.984743583936869e-08,
+          "relative_complex_error": 1.1800188035423982e-08,
+          "relative_complex_error_tolerance": 0.005
+        }
+      ],
+      "stored_linewidth_audit": {
+        "status": "pass",
+        "reference_nT": {
+          "min": 7.83713887502199,
+          "mean": 7.837593259488784,
+          "max": 7.838470587188577
+        },
+        "computed_nT": {
+          "min": 7.83713887502199,
+          "mean": 7.837593259488784,
+          "max": 7.838470587188577
+        },
+        "rtol": 1e-06
+      }
+    },
+    {
+      "case": "bres_12_nT",
+      "operating_points_ok": 128,
+      "operating_points_tested": 128,
+      "frozen_dc_check": {
+        "analytic_max_scaled_error": 2.1934648693210164e-16,
+        "finite_difference_max_scaled_error": 1.3661287454815014e-09,
+        "max_original_weight_error": 2.7755575615628914e-16,
+        "original_alpha_channels_tested": 128,
+        "original_alpha_channels_masked": 0,
+        "status": "pass"
+      },
+      "representative_sensor_id": 64,
+      "dynamic_jacobian": {
+        "fd_relative_A_change": 3.797775327490274e-12,
+        "fd_relative_D_change": 1.357403305254883e-12,
+        "fd_scaled_dc_change": 8.577963002256975e-13,
+        "fd_step_polarization_used": 5e-06,
+        "fd_step_T_used": 5e-13,
+        "status": "pass",
+        "spectral_abscissa_per_s": -290.3829612902859,
+        "fd_tolerance": 1e-05
+      },
+      "stored_linewidth_audit": {
+        "status": "pass",
+        "reference_nT": {
+          "min": 7.843190072617976,
+          "mean": 7.847588479744659,
+          "max": 7.853609592244995
+        },
+        "computed_nT": {
+          "min": 7.843190072617976,
+          "mean": 7.847588479744661,
+          "max": 7.853609592244995
+        },
+        "rtol": 1e-06
+      }
+    },
+    {
+      "case": "comsol_theta5deg",
+      "operating_points_ok": 128,
+      "operating_points_tested": 128,
+      "frozen_dc_check": {
+        "analytic_max_scaled_error": 4.3792946492988495e-16,
+        "finite_difference_max_scaled_error": 7.822355030897612e-09,
+        "max_original_weight_error": 4.440892098500626e-16,
+        "original_alpha_channels_tested": 128,
+        "original_alpha_channels_masked": 0,
+        "status": "pass"
+      },
+      "representative_sensor_id": 72,
+      "dynamic_jacobian": {
+        "fd_relative_A_change": 1.3975736967252475e-11,
+        "fd_relative_D_change": 1.9083267179037107e-11,
+        "fd_scaled_dc_change": 1.1067765252420563e-11,
+        "fd_step_polarization_used": 5e-06,
+        "fd_step_T_used": 5e-13,
+        "status": "pass",
+        "spectral_abscissa_per_s": -306.90354983186245,
+        "fd_tolerance": 1e-05
+      },
+      "stored_linewidth_audit": {
+        "status": "not_applicable_comsol"
+      }
+    }
+  ]
+}

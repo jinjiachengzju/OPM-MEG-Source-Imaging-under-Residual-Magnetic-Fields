@@ -1,0 +1,25 @@
+case,generator,calibration,level,level_unit,model,statistic,status,n_trials,n_valid,n_failed,n_draws,n_valid_draws,estimate_mm,ci_lower_mm,ci_upper_mm
+comsol_theta5deg,dynamic_bloch,field_bias,-1.0,nT,ideal,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,-1.0,nT,gain,change_in_RMS,ok,200,200,0,1,1,0.47004415031457025,0.23308502701355072,0.7091131365397697
+comsol_theta5deg,dynamic_bloch,field_bias,-1.0,nT,full,change_in_RMS,ok,200,200,0,1,1,1.6357221677604068,1.484358820834291,1.7870307573913473
+comsol_theta5deg,dynamic_bloch,field_bias,-0.5,nT,ideal,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,-0.5,nT,gain,change_in_RMS,ok,200,200,0,1,1,0.12404558335588511,-0.01021467657294599,0.25640672994170927
+comsol_theta5deg,dynamic_bloch,field_bias,-0.5,nT,full,change_in_RMS,ok,200,200,0,1,1,0.46303303311419297,0.3640700534647797,0.5613393293616762
+comsol_theta5deg,dynamic_bloch,field_bias,0.5,nT,ideal,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,0.5,nT,gain,change_in_RMS,ok,200,200,0,1,1,0.02534257494922887,-0.04593383305624441,0.10045845497695755
+comsol_theta5deg,dynamic_bloch,field_bias,0.5,nT,full,change_in_RMS,ok,200,200,0,1,1,-0.03283373394151923,-0.16625632634852572,0.1051048747998335
+comsol_theta5deg,dynamic_bloch,field_bias,1.0,nT,ideal,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,1.0,nT,gain,change_in_RMS,ok,200,200,0,1,1,0.04277289637210391,-0.05274545617974182,0.13357432021615182
+comsol_theta5deg,dynamic_bloch,field_bias,1.0,nT,full,change_in_RMS,ok,200,200,0,1,1,0.5598679107377538,0.28531892373338374,0.908943293562508
+comsol_theta5deg,dynamic_bloch,field_bias,0.0,nT,ideal,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,0.0,nT,gain,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,field_bias,0.0,nT,full,change_in_RMS,ok,200,200,0,1,1,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,orientation,0.0,deg RMS,ideal,change_in_RMS,ok,128,128,0,8,8,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,orientation,0.0,deg RMS,gain,change_in_RMS,ok,128,128,0,8,8,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,orientation,0.0,deg RMS,full,change_in_RMS,ok,128,128,0,8,8,0.0,0.0,0.0
+comsol_theta5deg,dynamic_bloch,orientation,0.5,deg RMS,ideal,change_in_RMS,ok,128,128,0,8,8,-0.04677907012021354,-0.12271168413420339,0.02817009558273023
+comsol_theta5deg,dynamic_bloch,orientation,0.5,deg RMS,gain,change_in_RMS,ok,128,128,0,8,8,-2.3509222182305223e-06,-0.10246030475520176,0.11457203723001007
+comsol_theta5deg,dynamic_bloch,orientation,0.5,deg RMS,full,change_in_RMS,ok,128,128,0,8,8,-0.017188460816099482,-0.0717605847214735,0.026471151399333214
+comsol_theta5deg,dynamic_bloch,orientation,2.0,deg RMS,ideal,change_in_RMS,ok,128,128,0,8,8,-0.07639383787214626,-0.29613553680553745,0.18447596553969633
+comsol_theta5deg,dynamic_bloch,orientation,2.0,deg RMS,gain,change_in_RMS,ok,128,128,0,8,8,-0.04667647197971547,-0.29648422617115117,0.26019650404454436
+comsol_theta5deg,dynamic_bloch,orientation,2.0,deg RMS,full,change_in_RMS,ok,128,128,0,8,8,0.05604376211014417,-0.06988559983362864,0.18920715080936396

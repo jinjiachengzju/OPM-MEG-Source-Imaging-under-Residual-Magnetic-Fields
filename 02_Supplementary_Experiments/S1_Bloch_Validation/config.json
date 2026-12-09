@@ -1,0 +1,18 @@
+{
+  "b_res_nT": [0.0, 4.0, 12.0],
+  "gradient_nT_per_m": 10.0,
+  "include_comsol": false,
+  "frequency_points": 79,
+  "stress_multipliers": [1.0, 3.0, 10.0, 30.0, 100.0, 300.0, 1000.0],
+  "phase_samples": 128,
+  "response_floor_fraction": 1e-6,
+  "polarization_floor": 1e-12,
+  "magnitude_tolerance_fraction": 0.05,
+  "phase_tolerance_deg": 5.0,
+  "linearity_tolerance_fraction": 0.05,
+  "linewidth_audit_rtol": 1e-6,
+  "dynamic_fd_step_polarization": 1e-5,
+  "dynamic_fd_step_T": 1e-12,
+  "dynamic_fd_tolerance": 1e-5,
+  "time_domain_check": true
+}

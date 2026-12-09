@@ -1,0 +1,5 @@
+bres_4_nT_main_noise_T.npy filter=lfs diff=lfs merge=lfs -text
+bres_0_nT_main_noise_T.npy filter=lfs diff=lfs merge=lfs -text
+comsol_theta5deg_main_noise_T.npy filter=lfs diff=lfs merge=lfs -text
+comsol_theta5deg_orientation_noise_T.npy filter=lfs diff=lfs merge=lfs -text
+02_typical_xy_power_maps_Gzz10_Bres0_4_8_12_M128_K500_BluePurpleToOrangeRed.svg filter=lfs diff=lfs merge=lfs -text
